@@ -1,0 +1,18 @@
+@media (max-width: 768px) {
+    nav.navbar .container-fluid .active::before {
+        width: 100%;
+    }
+
+    .nav-item {
+        padding: 5px 0px;
+    }
+}
+
+@media (min-width: 1200px) {
+
+    nav>div,
+    section>div {
+        padding-left: 100px !important;
+        padding-right: 100px !important;
+    }
+}
